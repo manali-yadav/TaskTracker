@@ -1,0 +1,153 @@
+2026-03-26 10:07:03 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-03-26 10:07:03 [main] INFO  c.p.t.TasktrackerApplication - Starting TasktrackerApplication using Java 17.0.12 with PID 20536 (D:\FullStack\my-project\tasktracker\target\classes started by manali.yadav in D:\FullStack\my-project)
+2026-03-26 10:07:03 [main] DEBUG c.p.t.TasktrackerApplication - Running with Spring Boot v3.5.12, Spring v6.2.17
+2026-03-26 10:07:03 [main] INFO  c.p.t.TasktrackerApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-26 10:07:04 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 10:07:04 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 109 ms. Found 2 JPA repository interfaces.
+2026-03-26 10:07:05 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-26 10:07:05 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-26 10:07:05 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-26 10:07:05 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-26 10:07:05 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-26 10:07:05 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2354 ms
+2026-03-26 10:07:05 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-26 10:07:05 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.44.Final
+2026-03-26 10:07:05 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-26 10:07:06 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 10:07:06 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-26 10:07:06 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b50c21
+2026-03-26 10:07:06 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-26 10:07:07 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 10:07:08 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 10:07:08 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 10:07:09 [main] DEBUG c.p.t.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-03-26 10:07:09 [main] INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-03-26 10:07:09 [main] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-03-26 10:07:10 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-26 10:07:10 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-26 10:07:10 [main] INFO  c.p.t.TasktrackerApplication - Started TasktrackerApplication in 8.005 seconds (process running for 8.597)
+2026-03-26 10:07:48 [http-nio-8081-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-26 10:07:48 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-26 10:07:48 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+
+D:\FullStack\my-project\logs\tasktracker.log2026-03-26 10:16:13 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-26 10:16:14 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-26 10:16:14 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 10:16:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-26 10:16:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-26 10:16:25 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-03-26 10:16:25 [main] INFO  c.p.t.TasktrackerApplication - Starting TasktrackerApplication using Java 17.0.12 with PID 17148 (D:\FullStack\my-project\tasktracker\target\classes started by manali.yadav in D:\FullStack\my-project)
+2026-03-26 10:16:25 [main] DEBUG c.p.t.TasktrackerApplication - Running with Spring Boot v3.5.12, Spring v6.2.17
+2026-03-26 10:16:25 [main] INFO  c.p.t.TasktrackerApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-26 10:16:26 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 10:16:26 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 74 ms. Found 2 JPA repository interfaces.
+2026-03-26 10:16:27 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-26 10:16:27 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-26 10:16:27 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-26 10:16:27 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-26 10:16:27 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-26 10:16:27 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2408 ms
+2026-03-26 10:16:28 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-26 10:16:28 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.44.Final
+2026-03-26 10:16:28 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-26 10:16:28 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 10:16:28 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-26 10:16:29 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@120d6cbf
+2026-03-26 10:16:29 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-26 10:16:29 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 10:16:31 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 10:16:31 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 10:16:31 [main] DEBUG c.p.t.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-03-26 10:16:31 [main] INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-03-26 10:16:31 [main] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-03-26 10:16:33 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-26 10:16:34 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-26 10:16:34 [main] INFO  c.p.t.TasktrackerApplication - Started TasktrackerApplication in 9.498 seconds (process running for 10.232)
+2026-03-26 10:16:40 [http-nio-8081-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-26 10:16:40 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-26 10:16:40 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-26 10:17:23 [http-nio-8081-exec-8] WARN  c.p.t.e.GlobalExceptionHandler - Bad credentials attempt
+2026-03-26 10:17:23 [http-nio-8081-exec-8] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=401, message=Invalid email or password!
+2026-03-26 10:17:56 [http-nio-8081-exec-1] WARN  c.p.t.e.GlobalExceptionHandler - Bad credentials attempt
+2026-03-26 10:17:56 [http-nio-8081-exec-1] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=401, message=Invalid email or password!
+2026-03-26 10:18:50 [http-nio-8081-exec-2] WARN  c.p.t.e.GlobalExceptionHandler - Validation failed: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.peoplestrong.tasktracker.dto.TaskResponse> com.peoplestrong.tasktracker.controller.TaskController.createTask(com.peoplestrong.tasktracker.dto.TaskRequest): [Field error in object 'taskRequest' on field 'dueDate': rejected value [2026-03-06]; codes [FutureOrPresent.taskRequest.dueDate,FutureOrPresent.dueDate,FutureOrPresent.java.time.LocalDate,FutureOrPresent]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [taskRequest.dueDate,dueDate]; arguments []; default message [dueDate]]; default message [Due date cannot be in the past]] 
+2026-03-26 10:18:50 [http-nio-8081-exec-2] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=400, message=Validation failed
+2026-03-26 10:20:01 [http-nio-8081-exec-8] WARN  c.p.t.e.GlobalExceptionHandler - Validation failed: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.peoplestrong.tasktracker.dto.TaskResponse> com.peoplestrong.tasktracker.controller.TaskController.createTask(com.peoplestrong.tasktracker.dto.TaskRequest): [Field error in object 'taskRequest' on field 'dueDate': rejected value [2026-03-06]; codes [FutureOrPresent.taskRequest.dueDate,FutureOrPresent.dueDate,FutureOrPresent.java.time.LocalDate,FutureOrPresent]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [taskRequest.dueDate,dueDate]; arguments []; default message [dueDate]]; default message [Due date cannot be in the past]] 
+2026-03-26 10:20:01 [http-nio-8081-exec-8] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=400, message=Validation failed
+2026-03-26 10:20:04 [http-nio-8081-exec-10] WARN  c.p.t.e.GlobalExceptionHandler - Validation failed: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.peoplestrong.tasktracker.dto.TaskResponse> com.peoplestrong.tasktracker.controller.TaskController.createTask(com.peoplestrong.tasktracker.dto.TaskRequest): [Field error in object 'taskRequest' on field 'dueDate': rejected value [2026-03-06]; codes [FutureOrPresent.taskRequest.dueDate,FutureOrPresent.dueDate,FutureOrPresent.java.time.LocalDate,FutureOrPresent]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [taskRequest.dueDate,dueDate]; arguments []; default message [dueDate]]; default message [Due date cannot be in the past]] 
+2026-03-26 10:20:04 [http-nio-8081-exec-10] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=400, message=Validation failed
+2026-03-26 10:20:06 [http-nio-8081-exec-2] WARN  c.p.t.e.GlobalExceptionHandler - Validation failed: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.peoplestrong.tasktracker.dto.TaskResponse> com.peoplestrong.tasktracker.controller.TaskController.createTask(com.peoplestrong.tasktracker.dto.TaskRequest): [Field error in object 'taskRequest' on field 'dueDate': rejected value [2026-03-06]; codes [FutureOrPresent.taskRequest.dueDate,FutureOrPresent.dueDate,FutureOrPresent.java.time.LocalDate,FutureOrPresent]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [taskRequest.dueDate,dueDate]; arguments []; default message [dueDate]]; default message [Due date cannot be in the past]] 
+2026-03-26 10:20:06 [http-nio-8081-exec-2] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=400, message=Validation failed
+2026-03-26 10:36:59 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m30s52ms117µs500ns).
+2026-03-26 10:45:29 [http-nio-8081-exec-10] WARN  c.p.t.e.GlobalExceptionHandler - Validation failed: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.peoplestrong.tasktracker.dto.JwtResponse> com.peoplestrong.tasktracker.controller.AuthController.login(com.peoplestrong.tasktracker.dto.LoginRequest) with 2 errors: [Field error in object 'loginRequest' on field 'password': rejected value []; codes [NotBlank.loginRequest.password,NotBlank.password,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.password,password]; arguments []; default message [password]]; default message [Password is required]] [Field error in object 'loginRequest' on field 'email': rejected value []; codes [NotBlank.loginRequest.email,NotBlank.email,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.email,email]; arguments []; default message [email]]; default message [Email is required]] 
+2026-03-26 10:45:29 [http-nio-8081-exec-10] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=400, message=Validation failed
+2026-03-26 10:49:55 [http-nio-8081-exec-1] WARN  c.p.t.e.GlobalExceptionHandler - Validation failed: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.peoplestrong.tasktracker.dto.JwtResponse> com.peoplestrong.tasktracker.controller.AuthController.login(com.peoplestrong.tasktracker.dto.LoginRequest) with 2 errors: [Field error in object 'loginRequest' on field 'email': rejected value []; codes [NotBlank.loginRequest.email,NotBlank.email,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.email,email]; arguments []; default message [email]]; default message [Email is required]] [Field error in object 'loginRequest' on field 'password': rejected value []; codes [NotBlank.loginRequest.password,NotBlank.password,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.password,password]; arguments []; default message [password]]; default message [Password is required]] 
+2026-03-26 10:49:55 [http-nio-8081-exec-1] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=400, message=Validation failed
+2026-03-26 10:55:27 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-26 10:55:27 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-26 10:55:27 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 10:55:27 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-26 10:55:27 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-26 15:04:57 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-03-26 15:04:58 [main] INFO  c.p.t.TasktrackerApplication - Starting TasktrackerApplication using Java 17.0.12 with PID 8520 (D:\FullStack\my-project\tasktracker\target\classes started by manali.yadav in D:\FullStack\my-project)
+2026-03-26 15:04:58 [main] DEBUG c.p.t.TasktrackerApplication - Running with Spring Boot v3.5.12, Spring v6.2.17
+2026-03-26 15:04:58 [main] INFO  c.p.t.TasktrackerApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-26 15:04:59 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 15:04:59 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 72 ms. Found 2 JPA repository interfaces.
+2026-03-26 15:05:00 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-26 15:05:00 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-26 15:05:00 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-26 15:05:00 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-26 15:05:00 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-26 15:05:00 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2175 ms
+2026-03-26 15:05:00 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-26 15:05:00 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.44.Final
+2026-03-26 15:05:00 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-26 15:05:01 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 15:05:01 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-26 15:05:01 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2336cd91
+2026-03-26 15:05:01 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-26 15:05:01 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 15:05:03 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 15:05:03 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 15:05:03 [main] DEBUG c.p.t.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-03-26 15:05:04 [main] INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-03-26 15:05:04 [main] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-03-26 15:05:05 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-26 15:05:05 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-26 15:05:05 [main] INFO  c.p.t.TasktrackerApplication - Started TasktrackerApplication in 7.927 seconds (process running for 8.663)
+2026-03-26 15:05:53 [http-nio-8081-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-26 15:05:53 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-26 15:05:53 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-26 15:05:54 [http-nio-8081-exec-2] WARN  c.p.t.e.GlobalExceptionHandler - Bad credentials attempt
+2026-03-26 15:05:54 [http-nio-8081-exec-2] INFO  c.p.t.e.GlobalExceptionHandler - Sending error response: status=401, message=Invalid email or password!
+2026-03-26 15:10:08 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m36s224ms31µs500ns).
+2026-03-26 15:16:47 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m9s489ms64µs1ns).
+2026-03-26 15:22:56 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m38s978ms41µs401ns).
+2026-03-26 15:36:00 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m3s891ms295µs501ns).
+2026-03-26 16:02:02 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-26 16:02:02 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-26 16:02:02 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 16:02:02 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-26 16:02:02 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

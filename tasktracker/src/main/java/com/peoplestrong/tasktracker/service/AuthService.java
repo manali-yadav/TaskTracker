@@ -7,12 +7,14 @@ import com.peoplestrong.tasktracker.entity.User;
 import com.peoplestrong.tasktracker.repository.UserRepository;
 import com.peoplestrong.tasktracker.security.JwtUtils;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.security.authentication.AuthenticationManager;
+import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
-import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
+@Slf4j
 @Service
 @RequiredArgsConstructor
 public class AuthService {
@@ -23,46 +25,70 @@ public class AuthService {
     private final JwtUtils jwtUtils;
 
     public String register(RegisterRequest request) {
+        try {
+            log.info("Register attempt for email: {}", request.getEmail());
 
-        // Check if email already exists
-        if (userRepository.existsByEmail(request.getEmail())) {
-            throw new RuntimeException("Email already registered!");
+            if (userRepository.existsByEmail(request.getEmail())) {
+                log.warn("Email already registered: {}", request.getEmail());
+                throw new RuntimeException("Email already registered!");
+            }
+
+            User user = new User();
+            user.setName(request.getName());
+            user.setEmail(request.getEmail());
+            user.setPassword(passwordEncoder.encode(request.getPassword()));
+            user.setRole(request.getRole());
+
+            userRepository.save(user);
+
+            log.info("User registered successfully: {}", request.getEmail());
+            return "User registered successfully!";
+
+        } catch (RuntimeException ex) {
+            log.error("Registration failed for {}: {}",
+                    request.getEmail(), ex.getMessage());
+            throw ex;
+        } catch (Exception ex) {
+            log.error("Unexpected error during registration: {}", ex.getMessage());
+            throw new RuntimeException("Registration failed! Please try again.");
         }
-
-        // Create new user
-        User user = new User();
-        user.setName(request.getName());
-        user.setEmail(request.getEmail());
-        user.setPassword(passwordEncoder.encode(request.getPassword()));
-        user.setRole(request.getRole());
-
-        userRepository.save(user);
-
-        return "User registered successfully!";
     }
 
     public JwtResponse login(LoginRequest request) {
+        try {
+            log.info("Login attempt for email: {}", request.getEmail());
 
-        // Authenticate user
-        Authentication authentication = authenticationManager.authenticate(
-                new UsernamePasswordAuthenticationToken(
-                        request.getEmail(),
-                        request.getPassword()
-                )
-        );
+            authenticationManager.authenticate(
+                    new UsernamePasswordAuthenticationToken(
+                            request.getEmail(),
+                            request.getPassword()
+                    )
+            );
 
-        // If authentication successful generate token
-        String token = jwtUtils.generateToken(request.getEmail());
+            String token = jwtUtils.generateToken(request.getEmail());
 
-        // Get user details from DB
-        User user = userRepository.findByEmail(request.getEmail())
-                .orElseThrow(() -> new RuntimeException("User not found!"));
+            User user = userRepository.findByEmail(request.getEmail())
+                    .orElseThrow(() -> new RuntimeException("User not found!"));
 
-        return new JwtResponse(
-                token,
-                user.getName(),
-                user.getEmail(),
-                user.getRole()
-        );
+            log.info("Login successful for: {}", request.getEmail());
+
+            return new JwtResponse(
+                    token,
+                    user.getName(),
+                    user.getEmail(),
+                    user.getRole()
+            );
+
+        } catch (BadCredentialsException ex) {
+            log.warn("Invalid credentials for: {}", request.getEmail());
+            throw ex;
+        } catch (RuntimeException ex) {
+            log.error("Login failed for {}: {}",
+                    request.getEmail(), ex.getMessage());
+            throw ex;
+        } catch (Exception ex) {
+            log.error("Unexpected error during login: {}", ex.getMessage());
+            throw new RuntimeException("Login failed! Please try again.");
+        }
     }
 }

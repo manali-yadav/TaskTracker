@@ -11,7 +11,8 @@ import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-
+// Request response logging
+// add error response handiling
 @RestController
 @RequestMapping("/api/tasks")
 @RequiredArgsConstructor
@@ -75,5 +76,11 @@ public class TaskController {
     @GetMapping("/dashboard")
     public ResponseEntity<java.util.Map<String, Object>> getDashboard(){
         return ResponseEntity.ok(taskService.getDashboard());
+    }
+
+    // Get task history
+    @GetMapping("/{id}/history")
+    public ResponseEntity<TaskResponse> getTaskHistory(@PathVariable Long id) {
+        return ResponseEntity.ok(taskService.getTaskHistory(id));
     }
 }

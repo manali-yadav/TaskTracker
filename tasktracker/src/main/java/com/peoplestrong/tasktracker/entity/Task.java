@@ -55,6 +55,12 @@ public class Task {
         this.isOverdue = false;
     }
 
+    @Column(name = "started_at")
+    private LocalDateTime startedAt;
+
+    @Column(name = "completed_at")
+    private LocalDateTime completedAt;
+
     public enum Status {
         OPEN, IN_PROGRESS, DONE
     }

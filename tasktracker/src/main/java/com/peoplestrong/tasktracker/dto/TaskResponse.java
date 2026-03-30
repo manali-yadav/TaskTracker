@@ -23,4 +23,6 @@ public class TaskResponse {
     private String assignedToName;
     private String assignedToEmail;
     private LocalDateTime createdAt;
+    private LocalDateTime startedAt;
+    private LocalDateTime completedAt;
 }
