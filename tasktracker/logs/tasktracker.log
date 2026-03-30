@@ -161,3 +161,70 @@
 2026-03-30 12:09:57 [http-nio-8081-exec-7] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
 2026-03-30 12:10:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
 2026-03-30 12:10:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:10:57 [http-nio-8081-exec-10] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:10:57 [http-nio-8081-exec-10] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:11:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:11:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:11:57 [http-nio-8081-exec-8] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:11:57 [http-nio-8081-exec-8] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:12:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:12:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:12:57 [http-nio-8081-exec-2] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:12:57 [http-nio-8081-exec-2] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:13:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:13:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:13:57 [http-nio-8081-exec-4] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:13:57 [http-nio-8081-exec-4] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:14:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:14:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:14:57 [http-nio-8081-exec-7] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:14:57 [http-nio-8081-exec-7] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:15:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:15:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:15:57 [http-nio-8081-exec-10] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:15:57 [http-nio-8081-exec-10] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:16:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:16:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:16:57 [http-nio-8081-exec-8] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:16:57 [http-nio-8081-exec-8] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:17:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:17:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:17:57 [http-nio-8081-exec-2] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:17:57 [http-nio-8081-exec-2] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:18:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:18:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:18:57 [http-nio-8081-exec-4] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:18:57 [http-nio-8081-exec-4] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:19:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:19:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:19:57 [http-nio-8081-exec-6] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:19:57 [http-nio-8081-exec-6] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:20:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:20:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:20:57 [http-nio-8081-exec-9] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:20:57 [http-nio-8081-exec-9] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:21:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:21:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:21:57 [http-nio-8081-exec-1] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:21:57 [http-nio-8081-exec-1] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:22:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:22:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:22:57 [http-nio-8081-exec-3] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:22:57 [http-nio-8081-exec-3] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:23:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:23:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:23:57 [http-nio-8081-exec-5] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:23:57 [http-nio-8081-exec-5] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:24:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:24:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:24:57 [http-nio-8081-exec-6] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:24:57 [http-nio-8081-exec-6] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:25:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - Scheduler running — checking overdue tasks...
+2026-03-30 12:25:00 [scheduling-1] INFO  c.p.t.scheduler.OverdueTaskScheduler - No overdue tasks found.
+2026-03-30 12:25:15 [http-nio-8081-exec-9] DEBUG c.p.tasktracker.service.TaskService - Loading dashboard for: manali@gmail.com
+2026-03-30 12:25:15 [http-nio-8081-exec-9] DEBUG c.p.tasktracker.service.TaskService - Dashboard loaded successfully for: manali@gmail.com
+2026-03-30 12:25:26 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-30 12:25:26 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-30 12:25:26 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-30 12:25:26 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-30 12:25:26 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
