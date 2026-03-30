@@ -1,0 +1,325 @@
+<div class="dashboard-container">
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-dot"></div>
+      <h1> Task Tracker </h1>
+    </div>
+    <div class="nav-right">
+      <div class="user-info">
+        <div class="user-avatar">{{ userInitials }}</div>
+        <span class="user-name">{{ userName }}</span>
+        <span class="role-badge">{{ isAdmin ? 'Admin' : 'Employee' }}</span>
+      </div>
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- Messages -->
+    <div class="success-message" *ngIf="successMessage">{{ successMessage }}</div>
+    <div class="error-message" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div>
+        <div class="page-title">Dashboard</div>
+        <div class="page-subtitle">
+          {{ isAdmin ? 'Manage and track all tasks' : 'View your assigned tasks' }}
+        </div>
+      </div>
+      <button class="create-btn" *ngIf="isAdmin"
+              (click)="showCreateForm = !showCreateForm">
+        {{ showCreateForm ? '✕ Cancel' : '+ Create Task' }}
+      </button>
+    </div>
+
+    <!-- Stats Row -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-label">Total Tasks</div>
+        <div class="stat-value">{{ totalTasks }}</div>
+      </div>
+      <div class="stat-card open">
+        <div class="stat-label">Open</div>
+        <div class="stat-value">{{ openTasks }}</div>
+      </div>
+      <div class="stat-card inprogress">
+        <div class="stat-label">In Progress</div>
+        <div class="stat-value">{{ inProgressTasks }}</div>
+      </div>
+      <div class="stat-card done">
+        <div class="stat-label">Done</div>
+        <div class="stat-value">{{ doneTasks }}</div>
+      </div>
+    </div>
+
+    <!-- Create Task Form -->
+    <div class="create-form" *ngIf="showCreateForm && isAdmin">
+      <h3>Create New Task</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Title</label>
+          <input type="text" [(ngModel)]="newTask.title"
+                 placeholder="Task title" name="title"/>
+        </div>
+        <div class="form-group">
+          <label>Due Date</label>
+          <input type="date" [(ngModel)]="newTask.dueDate" name="dueDate"/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Priority</label>
+          <select [(ngModel)]="newTask.priority" name="priority">
+            <option *ngFor="let p of taskPriorities" [value]="p">{{p}}</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Assign To</label>
+          <label class="checkbox-label">
+            <input type="checkbox"
+                   [(ngModel)]="assignToMyself"
+                   name="assignToMyself"
+                   (change)="onAssignToMyselfChange()"/>
+            Assign to myself
+          </label>
+          <select *ngIf="!assignToMyself"
+                  [(ngModel)]="newTask.assignedTo" name="assignedTo">
+            <option [value]="0" disabled>Select employee</option>
+            <option *ngFor="let emp of employees" [value]="emp.id">
+              {{ emp.name }} — {{ emp.email }}
+            </option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Description</label>
+        <textarea [(ngModel)]="newTask.description"
+                  placeholder="Task description" name="description"></textarea>
+      </div>
+      <div class="form-actions">
+        <button class="submit-btn" (click)="createTask()">Create Task</button>
+        <button class="cancel-btn"
+                (click)="showCreateForm = false">Cancel</button>
+      </div>
+    </div>
+
+    <!-- Tasks Table Section -->
+    <div class="section">
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <div class="tab" [class.active]="activeTab === 'all'"
+             (click)="setTab('all')">
+          All <span class="tab-count">{{ totalTasks }}</span>
+        </div>
+        <div class="tab" [class.active]="activeTab === 'open'"
+             (click)="setTab('open')">
+          Open <span class="tab-count">{{ openTasks }}</span>
+        </div>
+        <div class="tab" [class.active]="activeTab === 'inprogress'"
+             (click)="setTab('inprogress')">
+          In Progress <span class="tab-count">{{ inProgressTasks }}</span>
+        </div>
+        <div class="tab" [class.active]="activeTab === 'done'"
+             (click)="setTab('done')">
+          Done <span class="tab-count">{{ doneTasks }}</span>
+        </div>
+        <div class="tab" [class.active]="activeTab === 'overdue'"
+             (click)="setTab('overdue')">
+          Overdue <span class="tab-count">{{ overdueTasks }}</span>
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters-row">
+        <input class="search-input"
+               [(ngModel)]="searchTitle"
+               (ngModelChange)="applyFilters()"
+               placeholder="Search by task title..."/>
+
+        <select class="filter-select"
+                [(ngModel)]="filterStatus"
+                (ngModelChange)="applyFilters()">
+          <option value="">All Statuses</option>
+          <option *ngFor="let s of taskStatuses" [value]="s">{{s}}</option>
+        </select>
+
+        <select class="filter-select"
+                [(ngModel)]="filterPriority"
+                (ngModelChange)="applyFilters()">
+          <option value="">All Priorities</option>
+          <option *ngFor="let p of taskPriorities" [value]="p">{{p}}</option>
+        </select>
+
+        <input class="filter-select"
+               [(ngModel)]="filterEmployee"
+               (ngModelChange)="applyFilters()"
+               placeholder="Filter by employee..."/>
+
+        <button class="clear-btn" (click)="clearFilters()">
+          Clear Filters
+        </button>
+      </div>
+
+      <!-- Table -->
+      <div class="empty-state" *ngIf="filteredTasks.length === 0">
+        No tasks found.
+      </div>
+
+      <table *ngIf="filteredTasks.length > 0">
+        <thead>
+        <tr>
+          <th>#</th>
+          <th>Title</th>
+          <th (click)="sortBy('status')"
+              [class.active-sort]="sortColumn === 'status'">
+            Status <span class="sort-icon">{{ getSortIcon('status') }}</span>
+          </th>
+          <th (click)="sortBy('priority')"
+              [class.active-sort]="sortColumn === 'priority'">
+            Priority <span class="sort-icon">{{ getSortIcon('priority') }}</span>
+          </th>
+          <th (click)="sortBy('assignedToName')"
+              [class.active-sort]="sortColumn === 'assignedToName'">
+            Assigned To <span class="sort-icon">{{ getSortIcon('assignedToName') }}</span>
+          </th>
+          <th (click)="sortBy('dueDate')"
+              [class.active-sort]="sortColumn === 'dueDate'">
+            Due Date <span class="sort-icon">{{ getSortIcon('dueDate') }}</span>
+          </th>
+          <th>Update Status</th>
+          <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr *ngFor="let task of filteredTasks; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>
+            <div class="task-title-cell">{{ task.title }}</div>
+            <div class="task-desc-cell">{{ task.description }}</div>
+            <span class="overdue-badge" *ngIf="task.isOverdue">OVERDUE</span>
+          </td>
+          <td>
+              <span [class]="'status-badge ' + getStatusClass(task.status)">
+                {{ task.status }}
+              </span>
+          </td>
+          <td>
+              <span [class]="'priority-badge ' + getPriorityClass(task.priority)">
+                {{ task.priority }}
+              </span>
+          </td>
+          <td>{{ task.assignedToName }}</td>
+          <td>{{ task.dueDate }}</td>
+          <td>
+            <select class="status-select"
+                    (change)="updateStatus(task.id, $any($event.target).value)"
+                    [ngModel]="task.status">
+              <option *ngFor="let s of taskStatuses" [value]="s">{{s}}</option>
+            </select>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button class="history-btn"
+                      (click)="openHistory(task)">History</button>
+              <button class="delete-btn" *ngIf="isAdmin"
+                      (click)="deleteTask(task.id)">Delete</button>
+            </div>
+          </td>
+        </tr>
+
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+
+  <!-- History Modal -->
+  <div class="modal-overlay" *ngIf="showHistoryModal" (click)="closeHistory()">
+    <div class="modal-box" (click)="$event.stopPropagation()">
+
+      <div class="modal-header">
+        <h3>Task History</h3>
+        <button class="modal-close" (click)="closeHistory()">✕</button>
+      </div>
+
+      <div class="modal-body" *ngIf="selectedTask">
+
+        <div class="history-title">{{ selectedTask.title }}</div>
+        <p class="history-desc">{{ selectedTask.description }}</p>
+
+        <div class="history-badges">
+        <span [class]="'status-badge ' + getStatusClass(selectedTask.status)">
+          {{ selectedTask.status }}
+        </span>
+          <span [class]="'priority-badge ' + getPriorityClass(selectedTask.priority)">
+          {{ selectedTask.priority }}
+        </span>
+          <span class="overdue-badge" *ngIf="selectedTask.isOverdue">OVERDUE</span>
+        </div>
+
+        <div class="history-timeline">
+
+          <div class="timeline-item completed">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-label">Task Created</div>
+              <div class="timeline-value">
+                {{ formatDate(selectedTask.createdAt) }}
+              </div>
+              <div class="timeline-meta">by {{ selectedTask.createdByName }}</div>
+            </div>
+          </div>
+
+          <div class="timeline-item completed">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-label">Assigned To</div>
+              <div class="timeline-value">{{ selectedTask.assignedToName }}</div>
+              <div class="timeline-meta">{{ selectedTask.assignedToEmail }}</div>
+            </div>
+          </div>
+
+          <div class="timeline-item completed">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-label">Due Date</div>
+              <div class="timeline-value">{{ selectedTask.dueDate }}</div>
+            </div>
+          </div>
+
+          <div class="timeline-item"
+               [class.completed]="selectedTask.startedAt">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-label">Work Started</div>
+              <div class="timeline-value">
+                {{ selectedTask.startedAt ?
+                formatDate(selectedTask.startedAt) :
+                'Not started yet' }}
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item"
+               [class.completed]="selectedTask.completedAt">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-label">Completed</div>
+              <div class="timeline-value">
+                {{ selectedTask.completedAt ?
+                formatDate(selectedTask.completedAt) :
+                'Not completed yet' }}
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
